@@ -1,6 +1,11 @@
 # Real-Time Face Detection with OpenCV
 
-A real-time computer vision project that detects faces from a live webcam feed using OpenCV's Haar Cascade classifier.
+A real-time computer vision project that detects faces from a live webcam feed using OpenCV’s Haar Cascade classifier. The program continuously captures frames from the computer’s default webcam, converts each frame from BGR color to grayscale, and analyzes it to locate frontal faces. OpenCV’s pre-trained Haar Cascade model checks image regions at multiple scales and returns the coordinates of regions that are likely to contain faces. The program then draws a green bounding box around each detected face and displays the processed frame in a window, updating the result as new frames arrive. Face detection runs continuously until the user presses the Esc key, after which the webcam is released and the display window is closed. This project demonstrates essential computer vision tasks, including webcam access, image preprocessing, object detection, visualization, keyboard input, and resource cleanup. It detects the presence and location of faces, but it does not identify the people in the video. Detection results may vary depending on lighting, face angle, camera quality, and whether the face is partially covered.
+
+<div align= "center">
+
+https://github.com/user-attachments/assets/a1af1424-a102-44d9-b7a9-a53e706f71c5
+</div>
 
 ---
 
