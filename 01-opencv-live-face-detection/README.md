@@ -27,7 +27,6 @@ https://github.com/user-attachments/assets/a1af1424-a102-44d9-b7a9-a53e706f71c5
 - [Privacy](#privacy)
 - [Possible Improvements](#possible-improvements)
 - [Author](#author)
-- [License](#license)
 
 ---
 
@@ -373,9 +372,3 @@ This project performs face detection only; it does not identify a person's ident
 ## Author
 
 **Melika KhalediMofrad**
-
----
-
-## License
-
-No license file is currently listed in this project. Add a `LICENSE` file if you want to specify how others may use, modify, and distribute this project.
