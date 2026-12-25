@@ -2,7 +2,7 @@
 
 | # | Project Name | Tech Stack | Description | Notebook |
 | :---: | :--- | :--- | :--- | :---: |
-| 01 | Live Face Detection | Python, OpenCV | Real-time face detection using Haar Cascade (`haarcascade_frontalface_default.xml`), BGR to Grayscale conversion, dynamic bounding box rendering, and safe resource cleanup. | [View Project](01-opencv-live-face-detection.ipynb) |
+| 01 | Live Face Detection | Python, OpenCV | Real-time face detection using Haar Cascade (`haarcascade_frontalface_default.xml`), BGR to Grayscale conversion, dynamic bounding box rendering, and safe resource cleanup. | [View Project](./01-opencv-live-face-detection/) |
 
 # Project 01: Live Face Detection with OpenCV
 
